@@ -39,10 +39,14 @@ checks and test workflows, tracks deploys and sends an alert when something brea
 <td width="50%"><a href="https://github.com/aamerdatascientist/asas-showcase"><img src="https://raw.githubusercontent.com/aamerdatascientist/asas-showcase/main/screenshots/desktop-executive-overview.png" alt="Asas executive overview"></a></td>
 <td width="50%"><a href="https://github.com/aamerdatascientist/moodheef-showcase"><img src="https://raw.githubusercontent.com/aamerdatascientist/moodheef-showcase/main/screenshots/owner-cockpit-en.png" alt="Moodheef owner cockpit"></a></td>
 </tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/aamerdatascientist/veronica-showcase"><img src="https://raw.githubusercontent.com/aamerdatascientist/veronica-showcase/main/screenshots/voice-page.png" alt="Veronica voice page" width="260"></a></td>
+<td width="50%"><a href="https://github.com/aamerdatascientist/veronica-cockpit-showcase"><img src="https://raw.githubusercontent.com/aamerdatascientist/veronica-cockpit-showcase/main/screenshots/cockpit.png" alt="Veronica Cockpit"></a></td>
+</tr>
 </table>
 
-These are my own products, so their code is private. Each link above goes to a showcase page with
-screenshots (using dummy data) and the architecture.
+The code for all four is private. Each link above goes to a showcase page with screenshots and the
+architecture. Any data shown is dummy data or has been blurred.
 
 ### Tools I use
 
