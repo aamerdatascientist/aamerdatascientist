@@ -1,60 +1,54 @@
-### Hi, I'm Aamer 👋
+## Hi, I'm Aamer
 
-**Data scientist · AI engineer · Software engineer** in Saudi Arabia. I design systems end to end,
-from the database schema and API to the AI features and the KPI dashboard on top, in Arabic and English.
+I'm a data scientist in Saudi Arabia who also builds AI systems and the software around them.
 
-- 📊 **Data:** Power BI, DAX, Power Query (M), SQL (ClickHouse, PostgreSQL), Python. KPI frameworks and Arabic / RTL reporting.
-- 🤖 **AI:** LLM features in production with the Claude API, including message classification, translation, reply drafts, AI-assisted data import and written report analysis, plus agent workflows.
-- 🛠️ **Software:** System design and full-stack work with .NET, TypeScript (NestJS, React) and PostgreSQL. Multi-tenant SaaS with row-level security, event-driven APIs and offline-first apps.
-- 🎓 BSc in Data Science
+Most of my work starts with data. I design KPI frameworks and dashboards in Power BI, write a lot of
+DAX and SQL, and automate the repetitive parts with Python, usually for reports that have to work in
+both Arabic and English. Over time I kept needing the systems behind the numbers too, so now I build
+those as well. That covers the database schema, the API, the AI features and the dashboard on top.
 
----
+On the AI side, I put language models to work in real products: they classify and translate guest
+messages, draft replies for a person to approve, match columns when data is imported, and write the
+analysis in management reports. I also run my own AI assistant, Veronica, every day.
 
-#### 🏗️ What I'm building
+On the software side, I care most about system design. My projects include multi-tenant databases
+with row-level security, event-driven APIs and apps that keep working offline.
+
+### What I'm building
+
+**[Asas](https://github.com/aamerdatascientist/asas-showcase)** is a site-management platform for
+construction companies, in Arabic and English. Engineers send daily reports from their phones, and
+managers see progress, delays and stock on one executive dashboard. It's in production at
+[asasksa.co](https://asasksa.co). Built with ASP.NET Core, React and PostgreSQL.
+
+**[Moodheef](https://github.com/aamerdatascientist/moodheef-showcase)** is a hotel management system
+for large hotels in Makkah. Hotel owners see all their hotels side by side, the front desk works from
+a live 3D room board, and every guest request or complaint becomes a ticket in one engine. Built with
+TypeScript, NestJS and PostgreSQL.
+
+**[Veronica](https://github.com/aamerdatascientist/veronica-showcase)** is my personal AI assistant.
+She runs on my own PC, and I talk to her by text or voice in English or Arabic. She researches,
+drafts my messages, reads them back before anything is sent, and opens and uses apps on my PC and Mac.
+
+**[Veronica Cockpit](https://github.com/aamerdatascientist/veronica-cockpit-showcase)** is the
+monitoring page Veronica and I use to keep an eye on my apps. It runs health checks, deep status
+checks and test workflows, tracks deploys and sends an alert when something breaks.
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-**[Asas · أساس](https://github.com/aamerdatascientist/asas-showcase)**<br>
-A bilingual site-management platform for construction companies. Daily field reports, stock and approvals feed an executive dashboard with plan vs. actual, forecast finish and lateness KPIs. It is live at [asasksa.co](https://asasksa.co).
-
-<sub>ASP.NET Core · React · PostgreSQL · dynamic schema per form</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[Moodheef · مضيف](https://github.com/aamerdatascientist/moodheef-showcase)**<br>
-A hotel management platform for large Makkah hotels. Its owner portfolio cockpit puts every hotel's KPIs side by side, and it adds a live 3D room board, one ticket engine and government reporting.
-
-<sub>TypeScript · NestJS · PostgreSQL RLS · React · three.js</sub>
-
-</td>
-</tr>
-<tr>
-<td><a href="https://github.com/aamerdatascientist/asas-showcase"><img src="https://raw.githubusercontent.com/aamerdatascientist/asas-showcase/main/screenshots/desktop-executive-overview.png" alt="Asas executive overview"></a></td>
-<td><a href="https://github.com/aamerdatascientist/moodheef-showcase"><img src="https://raw.githubusercontent.com/aamerdatascientist/moodheef-showcase/main/screenshots/owner-cockpit-en.png" alt="Moodheef owner cockpit"></a></td>
+<td width="50%"><a href="https://github.com/aamerdatascientist/asas-showcase"><img src="https://raw.githubusercontent.com/aamerdatascientist/asas-showcase/main/screenshots/desktop-executive-overview.png" alt="Asas executive overview"></a></td>
+<td width="50%"><a href="https://github.com/aamerdatascientist/moodheef-showcase"><img src="https://raw.githubusercontent.com/aamerdatascientist/moodheef-showcase/main/screenshots/owner-cockpit-en.png" alt="Moodheef owner cockpit"></a></td>
 </tr>
 </table>
 
-<sub>Both products are commercial, so their code is private. The showcase repos have screenshots (with dummy data) and the architecture.</sub>
+These are my own products, so their code is private. Each link above goes to a showcase page with
+screenshots (using dummy data) and the architecture.
 
----
+### Tools I use
 
-#### 🧰 Toolkit
+- **Data:** Power BI, DAX, Power Query, SQL (PostgreSQL, ClickHouse), Python, Excel
+- **AI:** LLM APIs, agents, prompt and evaluation work in Arabic and English
+- **Software:** C# and .NET, TypeScript, NestJS, React, PostgreSQL, Docker, GitHub Actions, Azure
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-555?style=flat)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
-![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat&logo=clickhouse&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat&logo=anthropic&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-
-#### 📫 Get in touch
-
-Open an issue on any of my public repos, or visit [asasksa.co](https://asasksa.co).
+I have a BSc in Data Science. If you'd like to talk about any of this, open an issue on one of my
+repos or reach me through [asasksa.co](https://asasksa.co).
